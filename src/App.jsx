@@ -64,17 +64,18 @@ function App() {
           <svg className="icon" role="presentation" aria-hidden="true">
             <use href="/icons.svg#social-icon"></use>
           </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
+          <h2>ช่องทางการติดต่อ</h2>
+          <p>มาร่วมกันshare Knowleage community</p>
           <ul>
             <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
+             {/*<a href="https://github.com/vitejs/vite" target="_blank"> */}
+             <a href="https://github.com/neuronfuzzy" target="_blank"> 
                 <svg
                   className="button-icon"
                   role="presentation"
                   aria-hidden="true"
                 >
-                  <use href="/icons.svg#atom-off"></use>
+                  <use href="/icons.svg#account-cowboy-hat"></use>
                 </svg>
                 GitHub
               </a>
