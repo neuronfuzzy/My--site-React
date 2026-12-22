@@ -1,0 +1,32 @@
+name: Deploy React App to Github Pages
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v8
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v8
+        with:
+          node-version: '24'
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build React app
+        run: npm run build
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v8
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+         # publish_dir: ./build
+          publish_dir: ./dist
