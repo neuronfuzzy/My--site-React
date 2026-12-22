@@ -2,6 +2,7 @@ import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
+import myLogo from './assets/account-cowboy-hat.svg'
 import './App.css'
 
 function App() {
@@ -18,7 +19,8 @@ function App() {
         <div>
           <h1>Aj@Ratiwat Paresri</h1>
           <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
+            {/*Edit <code>src/App.jsx</code> and save to test <code>HMR</code> */}
+            Web Long Learning  <code>By aj@Ratiwat Paresri</code> long life together  <code>HMR</code>
           </p>
         </div>
         <button
@@ -54,7 +56,7 @@ function App() {
             </li>
             <li>
               <a href="https://ajratiwat-frihost.firebaseapp.com/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
+                <img className="logo" src={myLogo} alt="" />
                 Web Learning ajRatiwat
               </a>
             </li>
