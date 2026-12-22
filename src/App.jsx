@@ -3,6 +3,7 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import myLogo from './assets/account-cowboy-hat.svg'
+import cyberLogo from './assets/cyb1.png'
 import './App.css'
 
 function App() {
@@ -56,7 +57,7 @@ function App() {
             </li>
             <li>
               <a href="https://ajratiwat-frihost.firebaseapp.com/" target="_blank">
-                <img className="logo" src={myLogo} alt="" />
+                <img className="logo" src={cyberLogo} alt="" />
                 Web Learning ajRatiwat
               </a>
             </li>
