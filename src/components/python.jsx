@@ -101,8 +101,8 @@ const PythonTutorial = () => {
                   บทที่ 1 พื้นฐาน Python
                 </a>
                 <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="/public/python/python_cmu1.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>1.1 พื้นฐาน python</a></li>
-                  <li><a className="dropdown-item" href="/public/python/kmitl_python.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>1.2 พื้นฐาน Python CMU</a></li>
+                  <li><a className="dropdown-item" href="./python/python_cmu1.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>1.1 พื้นฐาน python</a></li>
+                  <li><a className="dropdown-item" href="./python/kmitl_python.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>1.2 พื้นฐาน Python CMU</a></li>
                   <li><hr className="dropdown-divider" /></li>
                   <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/issues/1" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>1.3 ตัวอย่างโปรแกรม</a></li>
                 </ul>
@@ -114,10 +114,10 @@ const PythonTutorial = () => {
                   บทที่ 2 Function
                 </a>
                 <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="/public/python/บทที่2_python.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.1 Python Introduction</a></li>
-                  <li><a className="dropdown-item" href="/public/python/Basic_function1.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.2 Basic Function</a></li>
-                  <li><a className="dropdown-item" href="/public/python/ProgrammingExpertwithPython.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.3 คู่มือ Python ฉบับเต็ม</a></li>
-                  <li><a className="dropdown-item" href="/public/python/ตัวแปรและข้อความ.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.4 ตัวแปรและข้อความ</a></li>
+                  <li><a className="dropdown-item" href="./python/บทที่2_python.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.1 Python Introduction</a></li>
+                  <li><a className="dropdown-item" href="./python/Basic_function1.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.2 Basic Function</a></li>
+                  <li><a className="dropdown-item" href="./python/ProgrammingExpertwithPython.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.3 คู่มือ Python ฉบับเต็ม</a></li>
+                  <li><a className="dropdown-item" href="./python/ตัวแปรและข้อความ.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.4 ตัวแปรและข้อความ</a></li>
                   <li><hr className="dropdown-divider" /></li>
                   <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/pull/27" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.5 ตัวอย่าง Source Code</a></li>
                 </ul>
