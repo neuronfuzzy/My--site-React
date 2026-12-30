@@ -18,7 +18,12 @@ function Navbar({ isSidebarOpen, toggleSidebar, closeSidebar }) {
 {/* เพิ่มเมนู PYTHON ตรงนี้ */}
             <a href="#python" className="w3-bar-item w3-button">
               <i className="fa fa-code"></i> PYTHON
-            </a>            
+            </a>   
+{/* เพิ่มเมนู Rowmenu ตรงนี้
+            <a href="#Rowmenu" className="w3-bar-item w3-button">
+              <i className="fa fa-code"></i> ROW MENU
+            </a>             */}
+
 {/*        <a href="#team" className="w3-bar-item w3-button">
               <i className="fa fa-user"></i> TEAM
             </a> 
@@ -29,8 +34,8 @@ function Navbar({ isSidebarOpen, toggleSidebar, closeSidebar }) {
              <i className="fa fa-th"></i> PRICING  
             </a>  */ }
            
-            <a href="#testmenu" onClick={closeSidebar} className="w3-bar-item w3-button">
-              <i className="fa fa-th"></i> Test Menu </a>
+           {/* <a href="#testmenu" onClick={closeSidebar} className="w3-bar-item w3-button">
+              <i className="fa fa-th"></i> Test Menu </a> */}
             
             <a href="#contact" className="w3-bar-item w3-button">
               <i className="fa fa-envelope"></i> CONTACT
@@ -77,12 +82,9 @@ function Navbar({ isSidebarOpen, toggleSidebar, closeSidebar }) {
 
         {/* เพิ่มเมนู PYTHON ตรงนี้ */}
         <a href="#python" onClick={closeSidebar} className="w3-bar-item w3-button">PYTHON</a>
-        <a href="#testmenu" onClick={closeSidebar} className="w3-bar-item w3-button">
-          TEST MENU
-        </a>
-        <a href="#contact" onClick={closeSidebar} className="w3-bar-item w3-button">
-          CONTACT
-        </a>
+        {/* <a href="#Rowmenu" onClick={closeSidebar} className="w3-bar-item w3-button">ROW MENU</a>
+        <a href="#testmenu" onClick={closeSidebar} className="w3-bar-item w3-button">TEST MENU</a> */}
+        <a href="#contact" onClick={closeSidebar} className="w3-bar-item w3-button">CONTACT</a>
       </nav>
     </>
   );

@@ -1,7 +1,115 @@
-import React from 'react';
+import React, { useState } from 'react';
 
 const PythonTutorial = () => {
-  // สไตล์ภายใน (Inline Styles) ที่แปลงมาจากแท็ก <style> เดิม
+  const [openMenu, setOpenMenu] = useState(null);
+
+  // ข้อมูลเมนูบทที่ 1 - 9 และเมนูย่อยทั้งหมด
+  const chapters = [
+    {
+      id: 1,
+      label: 'บทที่ 1',
+      title: 'บทที่ 1 พื้นฐาน Python',
+      items: [
+        { label: '1.1 พื้นฐาน python', href: './python/python_cmu1.pdf' },
+        { label: '1.2 พื้นฐาน Python CMU', href: './python/kmitl_python.pdf' },
+        { divider: true },
+        { label: '1.3 ตัวอย่างโปรแกรม', href: 'https://github.com/neuronfuzzy/python_code/issues/1' },
+      ],
+    },
+    {
+      id: 2,
+      label: 'บทที่ 2',
+      title: 'บทที่ 2 Function',
+      items: [
+        { label: '2.1 Python Introduction', href: './python/บทที่2_python.pdf' },
+        { label: '2.2 Basic Function', href: './python/Basic_function1.pdf' },
+        { label: '2.3 คู่มือ Python ฉบับเต็ม', href: './python/ProgrammingExpertwithPython.pdf' },
+        { label: '2.4 ตัวแปรและข้อความ', href: './python/ตัวแปรและข้อความ.pdf' },
+        { divider: true },
+        { label: '2.5 ตัวอย่าง Source Code', href: 'https://github.com/neuronfuzzy/python_code/pull/27' },
+      ],
+    },
+    {
+      id: 3,
+      label: 'บทที่ 3',
+      title: 'บทที่ 3 Conditional',
+      useSarabun: true,
+      items: [
+        { label: '3.1 Selection แบบที่ 1', href: './python/python_cmu1_selecton.pdf' },
+        { label: '3.2 Selection แบบที่ 2', href: './python/แบบฝึกหัดselection-condiftion1.pdf' },
+        { divider: true },
+        { label: '3.3 ตัวอย่างที่ 3.1', href: 'https://github.com/neuronfuzzy/python_code/issues/3' },
+        { label: 'ตัวอย่างที่ 3.2', href: 'https://github.com/neuronfuzzy/python_code/blob/code_unit5_new/unit5-v01.md' },
+        { label: 'ตัวอย่างที่ 3.3', href: 'https://github.com/neuronfuzzy/python_code/blob/code_unit5_new/unit5-v02.md' },
+      ],
+    },
+    {
+      id: 4,
+      label: 'บทที่ 4',
+      title: 'บทที่ 4 List Tuple Dictionary',
+      useSarabun: true,
+      items: [
+        { label: '4.1 แบบ List', href: './python/list_python.pdf' },
+        { label: '4.2 แบบ Tuple', href: '#' },
+        { label: '4.3 แบบ Dictionary', href: './python/set_dataDictionary.pdf' },
+        { divider: true },
+        { label: '4.4 ตัวอย่างที่ 4.1', href: 'https://github.com/neuronfuzzy/python_code/issues/4' },
+        { label: '4.5 ตัวอย่างที่ 4.2', href: 'https://github.com/neuronfuzzy/python_code/issues/4' },
+      ],
+    },
+    {
+      id: 5,
+      label: 'บทที่ 5',
+      title: 'บทที่ 5 File I/O',
+      items: [
+        { label: 'Text File', href: 'https://github.com/neuronfuzzy/python_code/issues/7' },
+        { label: 'CSV File', href: 'https://github.com/neuronfuzzy/python_code/issues/8' },
+        { label: 'JSON File', href: 'https://github.com/neuronfuzzy/python_code/issues/9' },
+      ],
+    },
+    {
+      id: 6,
+      label: 'บทที่ 6',
+      title: 'บทที่ 6 - String',
+      items: [
+        { label: 'String แบบที่ 1', href: './python/String1.pdf' },
+        { label: 'String แบบที่ 2', href: './python/String2.pdf' },
+        { label: 'แบบฝึกหัด', href: './python/Lab-String1.pdf' },
+        { label: '6.4 Basic-Input-output', href: './python/Basic_input-output-file.pdf' },
+      ],
+    },
+    {
+      id: 7,
+      label: 'บทที่ 7',
+      title: 'บทที่ 7',
+      items: [
+        { label: 'เนื้อหา 7.1', href: '#' },
+        { label: 'เนื้อหา 7.2', href: '#' },
+        { label: 'เนื้อหา 7.3', href: '#' },
+      ],
+    },
+    {
+      id: 8,
+      label: 'บทที่ 8',
+      title: 'บทที่ 8',
+      items: [
+        { label: 'เนื้อหา 8.1', href: '#' },
+        { label: 'เนื้อหา 8.2', href: '#' },
+      ],
+    },
+    {
+      id: 9,
+      label: 'บทที่ 9',
+      title: 'บทที่ 9 - GUI (Tkinter / PyQt)',
+      items: [
+        { label: 'บทที่ 9.1', href: 'https://classroom.google.com/w/NzU2MzQ1MTgyMjgw/tc/NzU2MzQ1MTgyMjk2' },
+        { label: 'MD File', href: 'https://github.com/neuronfuzzy/python_code/blob/main/unit9-gui.md' },
+        { label: 'ตัวอย่าง', href: 'https://github.com/neuronfuzzy/python_code/issues/10' },
+      ],
+    },
+  ];
+
+  // สไตล์ภายใน (Inline Styles)
   const styles = {
     body: {
       fontFamily: "'Niramit', sans-serif",
@@ -21,18 +129,90 @@ const PythonTutorial = () => {
       margin: 0,
       fontWeight: 600,
     },
+    navbar: {
+      backgroundColor: '#f8f9fa',
+      boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)',
+      position: 'sticky',
+      top: 0,
+      zIndex: 1000,
+      padding: '0.5rem 0',
+    },
+    navContainer: {
+      display: 'flex',
+      flexDirection: 'row',
+      alignItems: 'center',
+      justifyContent: 'space-between',
+      flexWrap: 'wrap',
+      gap: '10px',
+    },
+    navList: {
+      display: 'flex',
+      flexDirection: 'row',
+      alignItems: 'center',
+      listStyle: 'none',
+      margin: 0,
+      padding: 0,
+      gap: '4px',
+      flexWrap: 'wrap',
+    },
+    navItem: {
+      position: 'relative',
+    },
     navLink: {
       fontFamily: "'Kanit', sans-serif",
-      fontSize: '1.05rem',
+      fontSize: '0.98rem',
       fontWeight: 500,
       color: '#333',
+      textDecoration: 'none',
+      padding: '8px 12px',
+      borderRadius: '6px',
+      display: 'inline-block',
+      cursor: 'pointer',
+      whiteSpace: 'nowrap',
+      backgroundColor: 'transparent',
+      border: 'none',
+    },
+    navLinkActive: {
+      backgroundColor: '#e9ecef',
+      color: '#6f1e99',
     },
     dropdownMenu: {
+      position: 'absolute',
+      top: '100%',
+      left: 0,
+      minWidth: '230px',
+      backgroundColor: '#ffffff',
+      border: '1px solid rgba(0,0,0,0.12)',
+      borderRadius: '8px',
+      boxShadow: '0 6px 16px rgba(0, 0, 0, 0.12)',
+      listStyle: 'none',
+      margin: 0,
+      padding: '6px 0',
+      zIndex: 1050,
       fontFamily: "'Niramit', sans-serif",
       fontSize: '15px',
     },
+    dropdownHeader: {
+      fontFamily: "'Kanit', sans-serif",
+      fontSize: '13px',
+      fontWeight: 600,
+      color: '#6f1e99',
+      padding: '6px 16px',
+      borderBottom: '1px solid #eee',
+      marginBottom: '4px',
+    },
     dropdownItem: {
-      padding: '10px 20px',
+      display: 'block',
+      padding: '8px 18px',
+      color: '#333',
+      textDecoration: 'none',
+      whiteSpace: 'nowrap',
+    },
+    divider: {
+      height: '1px',
+      backgroundColor: '#e9ecef',
+      margin: '6px 0',
+      border: 'none',
     },
     mainContent: {
       minHeight: '70vh',
@@ -60,7 +240,7 @@ const PythonTutorial = () => {
       fontFamily: "'Sarabun', sans-serif",
       fontSize: '16px',
       color: '#ab1f81',
-    }
+    },
   };
 
   return (
@@ -76,156 +256,88 @@ const PythonTutorial = () => {
         </div>
       </header>
 
-      {/* Navbar (เมนูหลักส่วนหัวและเมนูย่อย) */}
-      <nav className="navbar navbar-expand-lg navbar-light bg-light sticky-top" style={{ boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)' }}>
-        <div className="container">
-          <a className="navbar-brand fw-bold text-primary" href="#">คู่มือ Python</a>
-          <button
-            className="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#mainNavbar"
-            aria-controls="mainNavbar"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
+      {/* Navbar แนวนอน (เมนูบทที่ 1 - 9 พร้อมเมนูย่อย) */}
+      <nav style={styles.navbar}>
+        <div className="container" style={styles.navContainer}>
+          <a
+            className="navbar-brand fw-bold text-primary"
+            href="#"
+            style={{ textDecoration: 'none', fontFamily: "'Kanit', sans-serif", fontSize: '1.1rem', whiteSpace: 'nowrap' }}
           >
-            <span className="navbar-toggler-icon"></span>
-          </button>
+            คู่มือ Python
+          </a>
 
-          <div className="collapse navbar-collapse" id="mainNavbar">
-            <ul className="navbar-nav me-auto mb-2 mb-lg-0">
+          <ul style={styles.navList}>
+            {chapters.map((chapter) => {
+              const isOpen = openMenu === chapter.id;
+              return (
+                <li
+                  key={chapter.id}
+                  style={styles.navItem}
+                  onMouseEnter={() => setOpenMenu(chapter.id)}
+                  onMouseLeave={() => setOpenMenu(null)}
+                >
+                  <button
+                    type="button"
+                    style={{
+                      ...styles.navLink,
+                      ...(isOpen ? styles.navLinkActive : {}),
+                    }}
+                    onClick={() => setOpenMenu(isOpen ? null : chapter.id)}
+                  >
+                    {chapter.label} ▾
+                  </button>
 
-              {/* บทที่ 1 */}
-              <li className="nav-item dropdown">
-                <a className="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" style={styles.navLink}>
-                  บทที่ 1 พื้นฐาน Python
-                </a>
-                <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="./python/python_cmu1.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>1.1 พื้นฐาน python</a></li>
-                  <li><a className="dropdown-item" href="./python/kmitl_python.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>1.2 พื้นฐาน Python CMU</a></li>
-                  <li><hr className="dropdown-divider" /></li>
-                  <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/issues/1" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>1.3 ตัวอย่างโปรแกรม</a></li>
-                </ul>
-              </li>
+                  {isOpen && (
+                    <ul style={styles.dropdownMenu}>
+                      <li style={styles.dropdownHeader}>{chapter.title}</li>
+                      {chapter.items.map((item, idx) =>
+                        item.divider ? (
+                          <li key={idx}>
+                            <hr style={styles.divider} />
+                          </li>
+                        ) : (
+                          <li key={idx}>
+                            <a
+                              href={item.href}
+                              target={item.href !== '#' ? '_blank' : undefined}
+                              rel={item.href !== '#' ? 'noopener noreferrer' : undefined}
+                              style={{
+                                ...styles.dropdownItem,
+                                ...(chapter.useSarabun ? styles.customFontSarabun : {}),
+                              }}
+                              onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = '#f1f3f5')}
+                              onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = 'transparent')}
+                            >
+                              {item.label}
+                            </a>
+                          </li>
+                        )
+                      )}
+                    </ul>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
 
-              {/* บทที่ 2 */}
-              <li className="nav-item dropdown">
-                <a className="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" style={styles.navLink}>
-                  บทที่ 2 Function
-                </a>
-                <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="./python/บทที่2_python.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.1 Python Introduction</a></li>
-                  <li><a className="dropdown-item" href="./python/Basic_function1.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.2 Basic Function</a></li>
-                  <li><a className="dropdown-item" href="./python/ProgrammingExpertwithPython.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.3 คู่มือ Python ฉบับเต็ม</a></li>
-                  <li><a className="dropdown-item" href="./python/ตัวแปรและข้อความ.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.4 ตัวแปรและข้อความ</a></li>
-                  <li><hr className="dropdown-divider" /></li>
-                  <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/pull/27" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>2.5 ตัวอย่าง Source Code</a></li>
-                </ul>
-              </li>
-
-              {/* บทที่ 3 */}
-              <li className="nav-item dropdown">
-                <a className="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" style={styles.navLink}>
-                  บทที่ 3 Conditional
-                </a>
-                <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="./python/python_cmu1_selecton.pdf" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>3.1 Selection แบบที่ 1</a></li>
-                  <li><a className="dropdown-item" href="./python/แบบฝึกหัดselection-condiftion1.pdf" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>3.2 Selection แบบที่ 2</a></li>
-                  <li><hr className="dropdown-divider" /></li>
-                  <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/issues/3" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>3.3 ตัวอย่างที่ 3.1</a></li>
-                  <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/blob/code_unit5_new/unit5-v01.md" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>ตัวอย่างที่ 3.2</a></li>
-                  <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/blob/code_unit5_new/unit5-v02.md" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>ตัวอย่างที่ 3.3</a></li>
-                </ul>
-              </li>
-
-              {/* บทที่ 4 */}
-              <li className="nav-item dropdown">
-                <a className="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" style={styles.navLink}>
-                  บทที่ 4 List Tuple Dictionary
-                </a>
-                <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="./python/list_python.pdf" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>4.1 แบบ List</a></li>
-                  <li><a className="dropdown-item" href="#" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>4.2 แบบ Tuple</a></li>
-                  <li><a className="dropdown-item" href="./python/set_dataDictionary.pdf" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>4.3 แบบ Dictionary</a></li>
-                  <li><hr className="dropdown-divider" /></li>
-                  <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/issues/4" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>4.4 ตัวอย่างที่ 4.1</a></li>
-                  <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/issues/4" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>4.5 ตัวอย่างที่ 4.2</a></li>
-                </ul>
-              </li>
-
-              {/* บทที่ 5 */}
-              <li className="nav-item dropdown">
-                <a className="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" style={styles.navLink}>
-                  บทที่ 5 File I/O
-                </a>
-                <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/issues/7" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>Text File</a></li>
-                  <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/issues/8" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>CSV File</a></li>
-                  <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/issues/9" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>JSON File</a></li>
-                </ul>
-              </li>
-
-              {/* บทที่ 6 */}
-              <li className="nav-item dropdown">
-                <a className="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" style={styles.navLink}>
-                  บทที่ 6 - String
-                </a>
-                <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="./python/String1.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>String แบบที่ 1</a></li>
-                  <li><a className="dropdown-item" href="./python/String2.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>String แบบที่ 2</a></li>
-                  <li><a className="dropdown-item" href="./python/Lab-String1.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>แบบฝึกหัด</a></li>
-                  <li><a className="dropdown-item" href="./python/Basic_input-output-file.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>6.4 Basic-Input-output</a></li>
-                </ul>
-              </li>
-
-              {/* บทที่ 7 */}
-              <li className="nav-item dropdown">
-                <a className="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" style={styles.navLink}>
-                  บทที่ 7
-                </a>
-                <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="#" style={styles.dropdownItem}>เนื้อหา 7.1</a></li>
-                  <li><a className="dropdown-item" href="#" style={styles.dropdownItem}>เนื้อหา 7.2</a></li>
-                  <li><a className="dropdown-item" href="#" style={styles.dropdownItem}>เนื้อหา 7.3</a></li>
-                </ul>
-              </li>
-
-              {/* บทที่ 8 */}
-              <li className="nav-item dropdown">
-                <a className="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" style={styles.navLink}>
-                  บทที่ 8
-                </a>
-                <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="#" style={styles.dropdownItem}>เนื้อหา 8.1</a></li>
-                  <li><a className="dropdown-item" href="#" style={styles.dropdownItem}>เนื้อหา 8.2</a></li>
-                </ul>
-              </li>
-
-              {/* บทที่ 9 */}
-              <li className="nav-item dropdown">
-                <a className="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" style={styles.navLink}>
-                  บทที่ 9 - GUI (Tkinter / PyQt)
-                </a>
-                <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="https://classroom.google.com/w/NzU2MzQ1MTgyMjgw/tc/NzU2MzQ1MTgyMjk2" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>บทที่ 9.1</a></li>
-                  <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/blob/main/unit9-gui.md" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>MD File</a></li>
-                  <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/issues/10" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>ตัวอย่าง</a></li>
-                </ul>
-              </li>
-
-            </ul>
-
-            <form className="d-flex" role="search" onSubmit={(e) => e.preventDefault()}>
-              <input className="form-control me-2" type="search" placeholder="ค้นหา..." aria-label="Search" />
-              <button className="btn btn-outline-primary" type="submit">ค้นหา</button>
-            </form>
-          </div>
+          <form className="d-flex" role="search" onSubmit={(e) => e.preventDefault()}>
+            <input
+              className="form-control form-control-sm me-2"
+              type="search"
+              placeholder="ค้นหา..."
+              aria-label="Search"
+              style={{ width: '140px' }}
+            />
+            <button className="btn btn-outline-primary btn-sm" type="submit">
+              ค้นหา
+            </button>
+          </form>
         </div>
       </nav>
 
       <div className="container my-4">
         <div className="row">
-
           {/* Sidebar เมนูซ้าย */}
           <div className="col-lg-3">
             <div style={styles.aside} className="p-3">

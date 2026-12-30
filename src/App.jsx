@@ -10,7 +10,8 @@ import Navbar from "./components/Navbar";
 import Header from "./components/Header";
 import About from "./components/About";
 import PythonTutorial from "./components/python";
-import DropdownMenuExample from "./components/testmenu";
+
+
 import Footer from "./components/Footer";
 
 {/* import Promo from "./components/Promo";
@@ -19,7 +20,9 @@ import Stats from "./components/Stats";
 import Work from "./components/Work";
 import Skills from "./components/Skills";
 import Pricing from "./components/Pricing"; 
-import Contact from "./components/Contact"; */}
+import Contact from "./components/Contact"; 
+import PythonTutorial2 from "./components/Rowmenu";
+import DropdownMenuExample from "./components/testmenu";*/}
 
 
 
@@ -55,10 +58,12 @@ function App() {
       <Skills />
       <Pricing /> 
       <Contact />
+      <PythonTutorial2 />
+      <DropdownMenuExample />
       */} 
 
       <PythonTutorial />
-      <DropdownMenuExample />
+
 
     {/* ส่วนติดต่อ */}
 
