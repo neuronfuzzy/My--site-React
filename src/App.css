@@ -2,8 +2,10 @@
 .bgimg-1 {
   background-position: center;
   background-size: cover;
-  {/*background-image: url("https://www.w3schools.com/w3images/mac.jpg"); */}
-  background-image: url("https://t3.ftcdn.net/jpg/05/57/38/92/240_F_557389202_QXoNvswTwpNcWHoy31mYjKddYkj15TYh.jpg")
+ background-image: url("https://www.w3schools.com/w3images/mac.jpg");
+ {/* background-image: url("https://t3.ftcdn.net/jpg/05/57/38/92/240_F_557389202_QXoNvswTwpNcWHoy31mYjKddYkj15TYh.jpg") */}
+
+  background-repeat: no-repeat;
   min-height: 100%;
 }
 
