@@ -1,4 +1,16 @@
-:root {
+/* กำหนดฟอนต์หลักของ Template */
+body, h1, h2, h3, h4, h5, h6 {
+  font-family: "Raleway", sans-serif;
+}
+
+/* สำคัญมาก: ต้องกำหนด height: 100% ให้ html, body และ #root 
+   เพื่อให้ Header (.bgimg-1) แสดงผลเต็มหน้าจอได้ */
+html, body, #root {
+  height: 100%;
+  line-height: 1.8;
+  margin: 0;
+
+/* :root {
   --text: #6b6375;
   --text-h: #08060d;
   --bg: #fff;
@@ -107,5 +119,5 @@ code {
   font-size: 15px;
   line-height: 135%;
   padding: 4px 8px;
-  background: var(--code-bg);
+  background: var(--code-bg); */
 }
