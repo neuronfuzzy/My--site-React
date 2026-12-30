@@ -9,24 +9,24 @@ const DropdownMenuExample = () => {
     {
       title: 'บทที่ 1 พื้นฐาน Python',
       subMenus: [
-        { label: '1.1 พื้นฐาน Python', link: '/public/python/python_cmu1.pdf' },
-        { label: '1.2 พื้นฐาน Python CMU', link: '/public/python/kmitl_python.pdf' },
+        { label: '1.1 พื้นฐาน Python', link: './python/python_cmu1.pdf' },
+        { label: '1.2 พื้นฐาน Python CMU', link: './python/kmitl_python.pdf' },
         { label: '1.3 ตัวอย่างโปรแกรม', link: 'https://github.com/neuronfuzzy/python_code/issues/1' },
       ],
     },
     {
       title: 'บทที่ 2 Function',
       subMenus: [
-        { label: '2.1 Python Introduction', link: '/public/python/บทที่2_python.pdf' },
-        { label: '2.2 Basic Function', link: '/public/python/Basic_function1.pdf' },
-        { label: '2.3 คู่มือ Python ฉบับเต็ม', link: './src/assets/pdf/ProgrammingExpertwithPython.pdf' },
+        { label: '2.1 Python Introduction', link: './python/บทที่2_python.pdf' },
+        { label: '2.2 Basic Function', link: './python/Basic_function1.pdf' },
+        { label: '2.3 คู่มือ Python ฉบับเต็ม', link: './python/ProgrammingExpertwithPython.pdf' },
       ],
     },
     {
       title: 'บทที่ 3 Function',
       subMenus: [
-        { label: '3.1 Python Introduction', link: './src/assets/pdf/python_cmu1_selecton.pdf' },
-        { label: '3.2 Basic Function', link: './python/แบบฝึกหัด' },
+        { label: '3.1 Python Introduction', link: './python/python_cmu1_selecton.pdf' },
+        { label: '3.2 Basic Function', link: './python/แบบฝึกหัดselection-condiftion1.pdf' },
         { label: '3.3 คู่มือ Python ฉบับเต็ม', link: './python/ProgrammingExpertwithPython.pdf' },
       ],
     },

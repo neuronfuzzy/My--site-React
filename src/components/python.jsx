@@ -129,8 +129,8 @@ const PythonTutorial = () => {
                   บทที่ 3 Conditional
                 </a>
                 <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="/public/python/python_cmu1_selecton.pdf" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>3.1 Selection แบบที่ 1</a></li>
-                  <li><a className="dropdown-item" href="/public/python/แบบฝึกหัดselection-condiftion1.pdf" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>3.2 Selection แบบที่ 2</a></li>
+                  <li><a className="dropdown-item" href="./python/python_cmu1_selecton.pdf" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>3.1 Selection แบบที่ 1</a></li>
+                  <li><a className="dropdown-item" href="./python/แบบฝึกหัดselection-condiftion1.pdf" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>3.2 Selection แบบที่ 2</a></li>
                   <li><hr className="dropdown-divider" /></li>
                   <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/issues/3" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>3.3 ตัวอย่างที่ 3.1</a></li>
                   <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/blob/code_unit5_new/unit5-v01.md" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>ตัวอย่างที่ 3.2</a></li>
@@ -144,9 +144,9 @@ const PythonTutorial = () => {
                   บทที่ 4 List Tuple Dictionary
                 </a>
                 <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="/public/python/list_python.pdf" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>4.1 แบบ List</a></li>
+                  <li><a className="dropdown-item" href="./python/list_python.pdf" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>4.1 แบบ List</a></li>
                   <li><a className="dropdown-item" href="#" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>4.2 แบบ Tuple</a></li>
-                  <li><a className="dropdown-item" href="/public/python/set_dataDictionary.pdf" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>4.3 แบบ Dictionary</a></li>
+                  <li><a className="dropdown-item" href="./python/set_dataDictionary.pdf" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>4.3 แบบ Dictionary</a></li>
                   <li><hr className="dropdown-divider" /></li>
                   <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/issues/4" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>4.4 ตัวอย่างที่ 4.1</a></li>
                   <li><a className="dropdown-item" href="https://github.com/neuronfuzzy/python_code/issues/4" target="_blank" rel="noopener noreferrer" style={{...styles.dropdownItem, ...styles.customFontSarabun}}>4.5 ตัวอย่างที่ 4.2</a></li>
@@ -171,10 +171,10 @@ const PythonTutorial = () => {
                   บทที่ 6 - String
                 </a>
                 <ul className="dropdown-menu" style={styles.dropdownMenu}>
-                  <li><a className="dropdown-item" href="/public/python/String1.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>String แบบที่ 1</a></li>
-                  <li><a className="dropdown-item" href="/public/python/String2.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>String แบบที่ 2</a></li>
-                  <li><a className="dropdown-item" href="/public/python/Lab-String1.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>แบบฝึกหัด</a></li>
-                  <li><a className="dropdown-item" href="/public/python/Basic_input-output-file.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>6.4 Basic-Input-output</a></li>
+                  <li><a className="dropdown-item" href="./python/String1.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>String แบบที่ 1</a></li>
+                  <li><a className="dropdown-item" href="./python/String2.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>String แบบที่ 2</a></li>
+                  <li><a className="dropdown-item" href="./python/Lab-String1.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>แบบฝึกหัด</a></li>
+                  <li><a className="dropdown-item" href="./python/Basic_input-output-file.pdf" target="_blank" rel="noopener noreferrer" style={styles.dropdownItem}>6.4 Basic-Input-output</a></li>
                 </ul>
               </li>
 

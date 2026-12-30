@@ -1,6 +1,7 @@
 /* กำหนดฟอนต์หลักของ Template */
 body, h1, h2, h3, h4, h5, h6 {
-  font-family: "Raleway", sans-serif;
+  font-family: "Niramit", sans-serif;
+  font-size: 16px;
 }
 
 /* สำคัญมาก: ต้องกำหนด height: 100% ให้ html, body และ #root 

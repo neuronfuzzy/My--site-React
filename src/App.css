@@ -2,7 +2,8 @@
 .bgimg-1 {
   background-position: center;
   background-size: cover;
-  background-image: url("https://www.w3schools.com/w3images/mac.jpg");
+ /* background-image: url("https://www.w3schools.com/w3images/mac.jpg"); */
+  background-image: url("https://as1.ftcdn.net/jpg/20/18/99/46/1000_F_2018994676_DhcdFGTbj6z2YuR4bHmU4a6UYzBjxegz.jpg");
   background-repeat: no-repeat;
   min-height: 100%;
 }
